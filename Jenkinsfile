@@ -3,11 +3,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {
-            steps {
-              git branch: 'main', url: 'https://github.com/hitz-web/jenkins-nodejs-cicd.git'
-        }
-
         stage('Build') {
             steps {
                 sh 'docker build -t jenkins-nodejs-cicd .'
